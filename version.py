@@ -1,5 +1,5 @@
-version = "v2.1.75"
-data = "27/11/2026"
+version = "v2.1.76"
+data = "30/11/2026"
 detail = """
         <div style="
             background-color: #f8d7da; 
