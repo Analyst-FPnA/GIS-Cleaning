@@ -1,5 +1,5 @@
-version = "v2.1.76"
-data = "30/11/2026"
+version = "v2.1.77"
+data = "15/12/2026"
 detail = """
         <div style="
             background-color: #f8d7da; 
@@ -11,7 +11,7 @@ detail = """
             padding: 10px 12px;
         ">
         <div style="font-size: 13px; font-weight: bold; margin-bottom: 8px;">
-            New Version Update Details: v2.1.76
+            New Version Update Details: v2.1.77
         </div>
         <ul style="padding-left: 18px; margin: 0;">
             <li></li>
